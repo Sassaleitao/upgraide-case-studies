@@ -375,9 +375,9 @@
     root = document.createElement('div');
     root.className = 'ucs';
     root.setAttribute('data-lenis-prevent', '');
-    /* Decisão do Sassa (28/11): sem foto na página e com o Beam. Os interruptores de revisão ficam escondidos. */
-    root.setAttribute('data-photo', 'off');
-    root.setAttribute('data-amb', 'beam');
+    /* Proposta do Sassa (28/11): sem foto e com o Beam. Os interruptores ficam visíveis para o Kiko comparar. */
+    root.setAttribute('data-photo', pref('ucs-photo') === 'on' ? 'on' : 'off');
+    root.setAttribute('data-amb', ['off', 'pulse', 'beam'].indexOf(pref('ucs-amb')) !== -1 ? pref('ucs-amb') : 'beam');
     root.innerHTML =
       '<div class="ucs-backdrop" data-close></div>' +
       '<div class="ucs-sheet" role="dialog" aria-modal="true" aria-labelledby="ucs-title" tabindex="-1">' +

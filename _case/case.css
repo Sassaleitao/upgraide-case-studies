@@ -672,5 +672,3 @@ img[src*="logo-inapal"] { height: 44px !important; width: auto !important; max-w
 /* 28/11: títulos dos cartões um pouco mais pequenos, para nenhum passar de 2 linhas */
 #case-studies button[data-ucs] h3 { font-size: 21px !important; letter-spacing: -0.01em; }
 
-/* 28/11: versão final, sem os interruptores de revisão */
-.ucs-review { display: none !important; }
